@@ -1,52 +1,154 @@
 # ProductDashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.7.
+A modern Angular 21 product dashboard application with search, filtering, rating, and real-time currency formatting.
 
-## Development server
+## Features
+
+✨ **Key Features:**
+- Search and filter products in real-time
+- View product cards with images and details
+- Interactive star rating system
+- Currency formatting (INR)
+- Time-ago pipe for display relative dates
+- Stock status indicator
+- Responsive design
+
+## Prerequisites
+
+Make sure you have the following installed:
+- **Node.js** (v18 or higher) - [Download](https://nodejs.org/)
+- **npm** (v10.9.7 or higher) - Comes with Node.js
+
+## Installation
+
+1. **Navigate to the project directory:**
+   ```bash
+   cd product-dashboard
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+## Running the Application
+
+### Development Server
 
 To start a local development server, run:
+
+```bash
+npm start
+```
+
+Or alternatively:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Once the server is running, open your browser and navigate to **http://localhost:4200/**. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
+## Building for Production
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+To build the project for production, run:
 
 ```bash
-ng generate --help
+npm run build
 ```
 
-## Building
+This will compile your project and store the build artifacts in the `dist/` directory. The production build is optimized for performance and speed.
 
-To build the project run:
+## Running Tests
+
+To execute unit tests with [Vitest](https://vitest.dev/), use:
 
 ```bash
-ng build
+npm test
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Project Structure
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
+```
+product-dashboard/
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   │   ├── product-card/
+│   │   │   └── star-rating/
+│   │   ├── data/
+│   │   │   └── mock-data.ts
+│   │   ├── models/
+│   │   │   └── product.model.ts
+│   │   ├── pipes/
+│   │   │   ├── currency-formatter.pipe.ts
+│   │   │   └── time-ago.pipe.ts
+│   │   ├── app.component.ts
+│   │   ├── app.config.ts
+│   │   └── app.routes.ts
+│   ├── index.html
+│   ├── main.ts
+│   └── styles.css
+├── angular.json
+├── package.json
+└── tsconfig.json
 ```
 
-## Running end-to-end tests
+## Available Scripts
 
-For end-to-end (e2e) testing, run:
+| Command | Description |
+|---------|-------------|
+| `npm start` | Start development server |
+| `npm run build` | Build for production |
+| `npm test` | Run unit tests |
+| `npm run watch` | Build in watch mode |
+
+## API & Dependencies
+
+- **Angular**: ^21.2.0
+- **RxJS**: ~7.8.0
+- **TypeScript**: ~5.9.2
+- **Express**: ^5.1.0 (for SSR)
+
+## Technologies Used
+
+- **Angular 21** - Progressive web framework
+- **TypeScript** - Typed JavaScript
+- **Signals** - Angular's new reactive API
+- **Computed** - Automatic dependency tracking
+- **Standalone Components** - Modern component structure
+- **Custom Pipes** - Time-ago and currency formatting
+- **CSS** - Responsive styling
+
+## Features Details
+
+### Product Card Component
+- Displays product information with images
+- Shows stock status with color indicators
+- Interactive star rating system
+- Formatted pricing display
+
+### Search Functionality
+- Real-time product search
+- Case-insensitive filtering
+- Dynamic result display
+
+### Pipes
+- **CurrencyFormatterPipe**: Formats numbers as INR currency
+- **TimeAgoPipe**: Displays relative time (e.g., "2 hours ago")
+
+## Troubleshooting
+
+If you encounter any issues:
+
+1. **Clear dependencies**: Delete `node_modules` and `package-lock.json`, then run `npm install`
+2. **Clear cache**: Run `ng cache clean`
+3. **Check Node version**: Ensure you're using Node.js 18+
+4. **Port already in use**: Change the port with `ng serve --port 4201`
+
+## License
+
+This project is open source and available under the MIT License.
 
 ```bash
 ng e2e
